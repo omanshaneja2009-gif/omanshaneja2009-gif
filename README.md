@@ -138,16 +138,19 @@ A retail data processing application that transforms raw CSV files into structur
 
 **Student Skill Exchange Platform**
 
-A student-focused skill exchange platform where learners can discover peers with complementary skills and send exchange requests.
+A responsive, student-focused platform that helps learners discover peers with complementary skills and connect through skill-exchange requests.
 
 **Key Features**
-- Student discovery and skill listings
-- Rule-based skill matching
-- Search and filters
-- Favourites
-- Exchange requests
+- Skill-based student discovery
+- Transparent, rule-based matching
+- Search and filters to find relevant skills
+- Save interesting profiles to favourites
+- Send and manage skill-exchange requests
+- LocalStorage persistence for the prototype
 
-<sub>Project showcase. Public repository coming soon.</sub>
+**Technology:** HTML5 · CSS3 · Vanilla JavaScript · LocalStorage
+
+<sub>Frontend-only prototype. Public repository coming soon.</sub>
 
 ---
 
