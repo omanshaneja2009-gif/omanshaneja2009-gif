@@ -76,14 +76,34 @@ More projects and experiments will be showcased here as my portfolio grows.
 
 <div align="center">
 
-### LET'S CONNECT
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Omansh_Aneja-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/omansh-aneja-5a4a31446)
+---
 
-<br/>
+<div align="center">
+
+## LET'S CONNECT
+
+<a href="https://github.com/omanshaneja2009-gif">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/omansh-aneja-5a4a31446">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/omansh._.co/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="mailto:omanshaneja2009@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Let's connect, collaborate and build something meaningful.**
 
 <sub>LEARN · BUILD · EXPLORE · REPEAT</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:111C35,100:080B16&height=100&section=footer" width="100%" />
-
 </div>
+
