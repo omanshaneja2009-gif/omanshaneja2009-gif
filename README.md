@@ -60,6 +60,18 @@ improving by building real projects.
 
 ---
 
+---
+
+## CURRENTLY FOCUSED ON
+
+- Strengthening programming fundamentals.
+- Practising Python through projects.
+- Building practical applications.
+- Improving problem-solving skills.
+- Exploring new areas of computer science.
+
+
+
 ## Featured Projects
 
 ### 01. Student Energy Planner
@@ -144,6 +156,15 @@ More projects and experiments will be showcased here as my portfolio grows.
 ---
 
 <div align="center">
+
+
+### Contribution Activity
+
+<div align="center">
+
+[![Omansh's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=omanshaneja2009-gif&theme=react-dark&hide_border=true&area=true)](https://github.com/omanshaneja2009-gif)
+
+</div>
 
 ## LET'S CONNECT
 
