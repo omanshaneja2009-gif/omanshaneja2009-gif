@@ -8,6 +8,11 @@ I'm passionate about learning by building — experimenting with ideas, developi
 
 ---
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Developer+%7C+Problem+Solver;Building+and+Learning+Every+Day" />
+</p>
+
+
 
 ### 💻 Tech Stack
 
@@ -74,6 +79,24 @@ Feel free to explore my repositories!
 ---
 
 *Learn continuously. Build consistently. Grow relentlessly.* 🚀
+
+---
+
+### 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/omansh-aneja-5a4a31446">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/omanshaneja2009-gif">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Learn. Build. Experiment. Repeat. 🚀</i>
+</p>
+
 
 <!--
 **omanshaneja2009-gif/omanshaneja2009-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
