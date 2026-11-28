@@ -32,6 +32,22 @@ I'm passionate about learning by building — experimenting with ideas, developi
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=omanshaneja2009-gif&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omanshaneja2009-gif&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=omanshaneja2009-gif&theme=tokyonight&hide_border=true"/>
+</p>
+
+
 ### 🚀 What I'm Exploring
 
 - Software Development
