@@ -1,114 +1,89 @@
-# Hey, I'm Omansh Aneja 👋
 
-### Computer Science Student | Developer | Lifelong Learner
+<div align="center">
 
-I enjoy exploring technology, building practical applications, and solving problems through code.
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080B16,50:111C35,100:164E63&text=OMANSH%20ANEJA&fontColor=EAFBFF&fontSize=48&fontAlignY=42&desc=BUILDING%20MY%20DEVELOPER%20JOURNEY&descSize=13&descAlignY=62&animation=fadeIn" width="100%" />
 
-I'm passionate about learning by building — experimenting with ideas, developing projects, and continuously improving my technical skills.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Learning+Through+Building;Turning+Ideas+Into+Projects;Always+Exploring+Something+New" />
 
----
+<br/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Developer+%7C+Problem+Solver;Building+and+Learning+Every+Day" />
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github)](https://github.com/omanshaneja2009-gif)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/omansh-aneja-5a4a31446)
 
-
-
-### 💻 Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Frontend Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend & Frameworks**
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
+</div>
 
 ---
 
-### 📊 GitHub Statistics
+## ABOUT ME
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=omanshaneja2009-gif&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omanshaneja2009-gif&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+I'm **Omansh Aneja**, a Computer Science student passionate about technology, programming, and building practical solutions.
 
-### 🔥 Contribution Streak
+I enjoy learning by experimenting, solving problems, and transforming ideas into working projects.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=omanshaneja2009-gif&theme=tokyonight&hide_border=true"/>
-</p>
-
-
-### 🚀 What I'm Exploring
-
-- Software Development
-- Data Analytics & Engineering
-- Web Development
-- Problem Solving
-- Building Real-World Applications
+- Exploring the world of software development.
+- Building projects through hands-on learning.
+- Improving my programming fundamentals.
+- Continuously discovering new possibilities in technology.
 
 ---
 
-### 📌 My Work
+## MY TECHNOLOGY STACK
 
-I use this space to document my development journey, showcase projects, experiment with new technologies, and share what I learn along the way.
+<div align="center">
 
-Feel free to explore my repositories!
+<img src="https://skillicons.dev/icons?i=python,html&theme=dark" />
 
----
+<br/><br/>
 
-### 🤝 Let's Connect
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/omansh-aneja-5a4a31446)
-- 💻 [GitHub](https://github.com/omanshaneja2009-gif)
-
----
-
-*Learn continuously. Build consistently. Grow relentlessly.* 🚀
+</div>
 
 ---
 
-### 🌐 Connect With Me
+## SELECTED WORK
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/omansh-aneja-5a4a31446">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/omanshaneja2009-gif">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <i>Learn. Build. Experiment. Repeat. 🚀</i>
-</p>
+### Student Energy Planner
 
+A Python-based command-line application designed to help students organize tasks, prioritize work, and plan study sessions.
 
-<!--
-**omanshaneja2009-gif/omanshaneja2009-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Focus:** Task Management · Scheduling · Problem Solving
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+More projects and experiments will be showcased here as my portfolio grows.
+
+---
+
+## GITHUB ACTIVITY
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=omanshaneja2009-gif&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omanshaneja2009-gif&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=omanshaneja2009-gif&theme=transparent&hide_border=true&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" />
+
+</div>
+
+---
+
+<div align="center">
+
+### LET'S CONNECT
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Omansh_Aneja-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/omansh-aneja-5a4a31446)
+
+<br/>
+
+<sub>LEARN · BUILD · EXPLORE · REPEAT</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:111C35,100:080B16&height=100&section=footer" width="100%" />
+
+</div>
