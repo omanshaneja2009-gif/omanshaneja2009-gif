@@ -60,6 +60,27 @@ improving by building real projects.
 
 ---
 
+## Featured Projects
+
+### 01. Student Energy Planner
+
+A Python-based command-line application
+that helps students organize tasks, prioritize
+work and create suggested study schedules.
+
+**Focus:** Task Management · Scheduling
+
+[View Repository](https://github.com/omanshaneja2009-gif/PYTHEN-COLLABORATIVE-PROJECT)
+
+---
+
+### More Projects Coming Soon
+
+Exploring new ideas, building practical applications
+and documenting my development journey.
+
+---
+
 
 ## SELECTED WORK
 
