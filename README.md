@@ -1,6 +1,20 @@
 
 <div align="center">
 
+<img src="assets/omansh-dev-banner.png" width="100%" alt="Omansh.dev - Personal Developer Portfolio"/>
+
+<br/>
+
+**Computer Science Student · Coder · Builder**
+
+Building. Learning. Experimenting. Growing.
+
+</div>
+
+---
+
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080B16,50:111C35,100:164E63&text=OMANSH%20ANEJA&fontColor=EAFBFF&fontSize=48&fontAlignY=42&desc=BUILDING%20MY%20DEVELOPER%20JOURNEY&descSize=13&descAlignY=62&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Learning+Through+Building;Turning+Ideas+Into+Projects;Always+Exploring+Something+New" />
