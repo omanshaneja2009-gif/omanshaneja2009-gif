@@ -150,7 +150,11 @@ A responsive, student-focused platform that helps learners discover peers with c
 
 **Technology:** HTML5 · CSS3 · Vanilla JavaScript · LocalStorage
 
-<sub>Frontend-only prototype. Public repository coming soon.</sub>
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/omanshaneja2009-gif/KnowBridge)
+
+[![Project Documentation](https://img.shields.io/badge/PROJECT_DOCUMENTATION-0A66C2?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/omanshaneja2009-gif/KnowBridge#readme)
+
+<sub>Frontend-only prototype. Demo data is stored locally in the browser.</sub>
 
 ---
 
