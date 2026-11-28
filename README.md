@@ -27,34 +27,39 @@ Building. Learning. Experimenting. Growing.
 </div>
 
 ---
+## About Me
 
-## ABOUT ME
+Hey, I'm **Omansh Aneja**.
 
-I'm **Omansh Aneja**, a Computer Science student passionate about technology, programming, and building practical solutions.
+A Computer Science student interested in programming,
+technology and building practical solutions.
 
-I enjoy learning by experimenting, solving problems, and transforming ideas into working projects.
+I believe in learning through experimentation and
+improving by building real projects.
 
-- Exploring the world of software development.
-- Building projects through hands-on learning.
-- Improving my programming fundamentals.
-- Continuously discovering new possibilities in technology.
+- Exploring software development
+- Strengthening programming fundamentals
+- Building practical applications
+- Learning something new every day
 
 ---
 
-## MY TECHNOLOGY STACK
 
-<div align="center">
+---
+
+
+## Technologies I Use
+
+<div align="left">
 
 <img src="https://skillicons.dev/icons?i=python,html&theme=dark" />
 
-<br/><br/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-
 </div>
 
+**Python** · **HTML5**
+
 ---
+
 
 ## SELECTED WORK
 
