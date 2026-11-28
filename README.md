@@ -45,11 +45,11 @@ I believe in learning through experimentation, solving problems and improving by
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
 
 <br/><br/>
 
-**Python** &nbsp; · &nbsp; **HTML5**
+**Python** &nbsp; · &nbsp; **HTML5** &nbsp; · &nbsp; **CSS3** &nbsp; · &nbsp; **JavaScript**
 
 </div>
 
@@ -57,17 +57,36 @@ I believe in learning through experimentation, solving problems and improving by
 
 ## CURRENTLY FOCUSED ON
 
-- Strengthening programming fundamentals
+- Building browser-based tools and web applications
 - Practising Python through projects
-- Building practical applications
+- Exploring data processing and analytics
+- Strengthening programming fundamentals
 - Improving problem-solving skills
-- Exploring computer science concepts
 
 ---
 
 ## FEATURED PROJECTS
 
-### 01. Student Energy Planner
+### 01. OMNIVERSE
+
+**Personal Chrome New Tab Dashboard**
+
+A customisable browser dashboard that brings everyday tools into one place, including quick links, tasks, weather, local time, voice controls and market information.
+
+**Key Features**
+- Custom wallpapers and accent themes
+- Quick links and task manager
+- Weather and local clock
+- Voice greeting and browser commands
+- Responsive dashboard layout
+
+**Technology:** HTML5 · CSS3 · JavaScript · Chrome Extensions Manifest V3
+
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/omanshaneja2009-gif/OMNIVERSE)
+
+---
+
+### 02. Student Energy Planner
 
 **A Python-based productivity application**
 
@@ -86,7 +105,7 @@ A command-line application designed to help students organize tasks, prioritize 
 
 ---
 
-### 02. DataPulse
+### 03. DataPulse
 
 **Retail Data Pipeline & Analytics Dashboard**
 
@@ -127,18 +146,18 @@ A retail data processing application that transforms raw CSV files into structur
 
 ---
 
-### 03. KnowBridge
+### 04. KnowBridge
 
 **Student Skill Exchange Platform**
 
-A student-focused web development project designed to help students discover peers with complementary skills and encourage knowledge exchange.
+A student-focused skill exchange platform where learners can discover peers with complementary skills and send exchange requests.
 
 **Key Features**
-- Student discovery
-- Skill-based matching
+- Student discovery and skill listings
+- Rule-based skill matching
 - Search and filters
+- Favourites
 - Exchange requests
-- Profile management
 
 <sub>Project showcase. Public repository coming soon.</sub>
 
