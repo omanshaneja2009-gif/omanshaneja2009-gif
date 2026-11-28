@@ -142,7 +142,19 @@ A retail data processing application that transforms raw CSV files into structur
 
 </div>
 
-<sub>Project showcase. Public repository coming soon.</sub>
+**Key Features**
+- CSV upload with automatic retail-pipeline or generic-cleaner routing
+- Bronze → Silver → Gold data processing
+- Data profiling, cleaning and rejected-row separation
+- Five data-quality checks with a data-trust score
+- Customer and product dimensions with a sales fact table
+- Interactive KPI cards, charts and file-level insights
+
+**Technology:** Python · Flask · HTML5 · CSS3 · JavaScript · Chart.js · CSV
+
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/omanshaneja2009-gif/DataPulse)
+
+[![View README](https://img.shields.io/badge/PROJECT_DOCUMENTATION-0A66C2?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/omanshaneja2009-gif/DataPulse#readme)
 
 ---
 
