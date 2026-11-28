@@ -74,6 +74,28 @@ work and create suggested study schedules.
 
 ---
 
+
+### 02. DataPulse — Retail Data Pipeline & Analytics Dashboard
+
+A retail data processing application that transforms raw CSV files into structured datasets.
+
+**Highlights**
+- Bronze, Silver and Gold processing layers
+- Data cleaning and validation
+- Analytics dashboard
+- Data quality reporting
+
+**Dashboard Preview**
+
+![DataPulse Dashboard](assets/projects/dash_desk.png)
+
+**Upload Interface**
+
+![DataPulse Upload](assets/projects/up_desk.png)
+
+---
+
+
 ### More Projects Coming Soon
 
 Exploring new ideas, building practical applications
@@ -98,26 +120,6 @@ More projects and experiments will be showcased here as my portfolio grows.
 
 ---
 
-
-### 02. DataPulse — Retail Data Pipeline & Analytics Dashboard
-
-A retail data processing application that transforms raw CSV files into structured datasets.
-
-**Highlights**
-- Bronze, Silver and Gold processing layers
-- Data cleaning and validation
-- Analytics dashboard
-- Data quality reporting
-
-**Dashboard Preview**
-
-![DataPulse Dashboard](assets/projects/dash_desk.png)
-
-**Upload Interface**
-
-![DataPulse Upload](assets/projects/up_desk.png)
-
----
 
 
 ## GITHUB ACTIVITY
